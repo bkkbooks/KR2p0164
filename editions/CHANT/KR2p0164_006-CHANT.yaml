@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2p0164/chant/v1/juan/6
+seq: 6
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 六聞之曰從政庸五德固三制除十怨五德一曰緩二曰恭三曰惠四曰仁五曰敬君子不寬則無以容百姓不恭則無以除辱不惠則無以聚民不仁則無以行政不敬則事無成三制持行視上衣食九曰犯人之務十曰口惠而不係興邦家治正教從命則正不勞壅戒先匿則自己始顯嘉勸信則偽不彰毋佔民歛則同不虧法盈惡則民不怨
+  hash: sha256:e4f2376db08f7b13ce25b75b41d38ea6de2f06e83c1e4e534095e5e8d07c6f1b
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2p0164_CHANT_006-1a.1-h}
+metadata:
+  title: 從政
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0164.xml
+hash: sha256:e3d78d0b1995741317a4624e45c4c2506fed29289dac81b5f6b10aaf2211fe46

@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2p0164/chant/v1/juan/3
+seq: 3
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 三聞之曰行在己而名在人名難爭也庸行不倦持善不厭雖世不識必或知之是故君子強行以待名之至也君子聞善言以改其言見善行納其身焉可謂學矣
+  hash: sha256:643f33e4c55bd1ab6e8b50c77e96180bfb4e95b12acd4df085932c0eb15e6097
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2p0164_CHANT_003-1a.1-h}
+metadata:
+  title: 從政
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0164.xml
+hash: sha256:a987ce185162cb0ddd20d2eb982d8fdb691e405374d0072c2c5c5146bc1cc1b7
