@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 五聞之曰從政所務三敬謹信信則得眾謹則遠戾遠戾所以毋暴毋虐毋賊毋貪不修不誨謂之必成則暴不教而殺則虐令無時事必有期則賊為利往事則貪
-  hash: sha256:0b1602d836e4542ee456ce28f005cffa2968819e4389c061f5434be5d87af4dc
+  text: 五聞之曰從政所務三敬謹信信則得衆謹則遠戾遠戾所以毋暴毋虐毋賊毋貪不修不誨謂之必成則暴不教而殺則虐令無時事必有期則賊為利往事則貪
+  hash: sha256:84a947b40b0a5d8e8aa42cf34c674838a205bae050af42e70e3b0fc7dce69a86
   markers:
   - {type: 'tls:head', offset: 0, content: '', id: KR2p0164_CHANT_005-1a.1-h}
 metadata:
@@ -15,4 +15,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR2p0164.xml
-hash: sha256:4fcc2658dbc5c6f085b618df9b30d13a35eafb7793c667fda26909eeaf4c8dc4
+hash: sha256:69805e9555e1aaa0dfc289a347699bcd16ac034a8ee11c2d4c2b720bcce9cfe5

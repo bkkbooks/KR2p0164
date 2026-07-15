@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 二聞之曰善人善人也是以得賢士一人一人譽四鄰失賢士一人謗亦隨是是故君子慎言而不慎事君子先人則啟道之後人則奉相之是以曰君子難得而易使也其使人器之小人先人則弁敔之後人則暴毀之是以曰小人易得而難使也其使人必求備焉
-  hash: sha256:2ca92037e3ecbb1fc271b04b41e459252efd395dcde2335ab0ec439d52b2e619
+  text: 二聞之曰善人善人也是以得賢士一人一人譽四鄰失賢士一人謗亦隨是是故君子慎言而不慎事君子先人則啓道之後人則奉相之是以曰君子難得而易使也其使人器之小人先人則辨敔之後人則暴毀之是以曰小人易得而難使也其使人必求備焉
+  hash: sha256:6723961a77d40bd7834be79830477596b3557fb8cb1350656faf71183e27ff64
   markers:
   - {type: 'tls:head', offset: 0, content: '', id: KR2p0164_CHANT_002-1a.1-h}
 metadata:
@@ -15,4 +15,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR2p0164.xml
-hash: sha256:7d63761b9a5d7b32f9f3d9094e214e571047018079a486be4f1c4dbd15c2dc88
+hash: sha256:ac9ff71f01ce584a2738e2b99fef4b742cfa8465d89c7cfef4258cb9f731e8d7

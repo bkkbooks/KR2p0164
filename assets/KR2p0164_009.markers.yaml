@@ -78,9 +78,10 @@ markers:
   - {type: 'tls:seg', offset: 141, content: '', id: KR2p0164_CHANT_009-1a.38}
   - {type: punctuation, offset: 146, content: ，, id: KR2p0164_CHANT_009-bkkpn35}
   - {type: 'tls:seg', offset: 146, content: '', id: KR2p0164_CHANT_009-1a.39}
+  - {type: substitution, offset: 150, original: 兇, replacement: 凶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16214}}
   - {type: punctuation, offset: 151, content: ，, id: KR2p0164_CHANT_009-bkkpn36}
   - {type: 'tls:seg', offset: 151, content: '', id: KR2p0164_CHANT_009-1a.40}
   - {type: punctuation, offset: 159, content: 。, id: KR2p0164_CHANT_009-bkkpn37}
   - {type: xml-element, offset: 159, content: '', id: KR2p0164_CHANT_009-bkkxmlele2, name: p, role: close}
   back: []
-hash: sha256:b82dc9734c1202564ab6e419cffcbe60f3af69cb351f6437b329318fc9c0ced9
+hash: sha256:7d03b2f30a25893a4ea67b961382bbb45e8f822da1fa2def9d6366a45d680460
